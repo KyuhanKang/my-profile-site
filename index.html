@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제임스 | AI 코딩 개발자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header/Navigation -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 transition-all duration-300">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                제임스
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#about" class="hover:text-purple-400 transition-colors">About</a></li>
+                <li><a href="#skills" class="hover:text-purple-400 transition-colors">Skills</a></li>
+                <li><a href="#projects" class="hover:text-purple-400 transition-colors">Projects</a></li>
+                <li><a href="#contact" class="hover:text-purple-400 transition-colors">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menuIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-800/95 backdrop-blur-md">
+            <ul class="px-6 py-4 space-y-4">
+                <li><a href="#about" class="block hover:text-purple-400 transition-colors">About</a></li>
+                <li><a href="#skills" class="block hover:text-purple-400 transition-colors">Skills</a></li>
+                <li><a href="#projects" class="block hover:text-purple-400 transition-colors">Projects</a></li>
+                <li><a href="#contact" class="block hover:text-purple-400 transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="text-center">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 animate-fadeIn">
+                안녕하세요,
+                <span class="bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                    제임스
+                </span>입니다
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 mb-8 animate-fadeIn animation-delay-200">
+                AI 코딩 개발자
+            </p>
+            <a href="#contact" class="inline-block px-8 py-3 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-full font-semibold hover:opacity-90 transition-opacity animate-fadeIn animation-delay-400">
+                연락하기
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-slate-800/30">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                    About Me
+                </span>
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Profile Image Placeholder -->
+                <div class="w-48 h-48 rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 p-1 flex-shrink-0">
+                    <div class="w-full h-full rounded-full bg-slate-800 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-slate-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <p class="text-lg text-slate-300 leading-relaxed">
+                        Claude coding을 통해 업무 자동화 및 효율화를 담당하고 있습니다.
+                        AI 기술을 활용하여 복잡한 문제를 해결하고, 개발 생산성을 높이는 것에 관심이 많습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-slate-800/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                    Skills
+                </span>
+            </h2>
+            <div class="flex flex-wrap justify-center gap-6">
+                <!-- HTML -->
+                <div class="skill-card group relative px-8 py-6 bg-slate-800 rounded-xl border border-slate-700 hover:border-transparent transition-all duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity -z-10 blur-sm"></div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🌐</div>
+                        <h3 class="text-xl font-semibold">HTML</h3>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="skill-card group relative px-8 py-6 bg-slate-800 rounded-xl border border-slate-700 hover:border-transparent transition-all duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity -z-10 blur-sm"></div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🎨</div>
+                        <h3 class="text-xl font-semibold">CSS</h3>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-card group relative px-8 py-6 bg-slate-800 rounded-xl border border-slate-700 hover:border-transparent transition-all duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity -z-10 blur-sm"></div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">⚡</div>
+                        <h3 class="text-xl font-semibold">JavaScript</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                    Projects
+                </span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="project-card group relative bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-transparent transition-all duration-300 hover:transform hover:scale-105 hover:shadow-2xl">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <div class="h-48 bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
+                        <span class="text-6xl">🚀</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">프로젝트 1</h3>
+                        <p class="text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 여기에 작성합니다.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-slate-700 rounded-lg hover:bg-slate-600 transition-colors text-sm">GitHub</a>
+                            <a href="#" class="px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg hover:opacity-90 transition-opacity text-sm">Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card group relative bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-transparent transition-all duration-300 hover:transform hover:scale-105 hover:shadow-2xl">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <div class="h-48 bg-gradient-to-br from-purple-600 to-green-600 flex items-center justify-center">
+                        <span class="text-6xl">💡</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">프로젝트 2</h3>
+                        <p class="text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 여기에 작성합니다.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-slate-700 rounded-lg hover:bg-slate-600 transition-colors text-sm">GitHub</a>
+                            <a href="#" class="px-4 py-2 bg-gradient-to-r from-purple-500 to-green-500 rounded-lg hover:opacity-90 transition-opacity text-sm">Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card group relative bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-transparent transition-all duration-300 hover:transform hover:scale-105 hover:shadow-2xl">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-xl opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <div class="h-48 bg-gradient-to-br from-green-600 to-blue-600 flex items-center justify-center">
+                        <span class="text-6xl">🎯</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">프로젝트 3</h3>
+                        <p class="text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 여기에 작성합니다.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-slate-700 rounded-lg hover:bg-slate-600 transition-colors text-sm">GitHub</a>
+                            <a href="#" class="px-4 py-2 bg-gradient-to-r from-green-500 to-blue-500 rounded-lg hover:opacity-90 transition-opacity text-sm">Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-slate-800/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">
+                <span class="bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 bg-clip-text text-transparent">
+                    Contact
+                </span>
+            </h2>
+            <p class="text-slate-400 mb-8">궁금한 점이 있으시면 언제든 연락주세요!</p>
+            <a href="mailto:xxxx@gmail.com" class="inline-flex items-center gap-4 px-12 py-5 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-full font-semibold hover:opacity-90 transition-opacity text-xl">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+                xxxx@gmail.com
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto text-center text-slate-500">
+            <p>&copy; 2025 제임스. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
